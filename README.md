@@ -1,3 +1,4 @@
 # Sales Dashboard (Ms. Excel Project)
 I developed this sales dashboard as a **personal learning project** to strengthen my skills in using Microsoft Excel for data analysis and visualization. This dashboard displays key sales performance metrics, including top-selling product categories, monthly and annual sales, and annual sales trends. By utilizing pivot tables, pivot charts, and slicers, this dashboard transforms raw sales data into interactive visualizations that support data exploration and business decision-making. This project reflects my hands-on learning journey in creating a clear, organized, and user-friendly dashboard, while also enhancing my analytical and problem-solving skills.
 ## Dashboard Preview
+<img width="5500" height="3889" alt="Image" src="https://github.com/user-attachments/assets/25fd6511-842d-4d53-bb25-509b797e1d46" />
